@@ -1,0 +1,6 @@
+{
+  "name": "Recovery Trajectory Monitor",
+  "description": "An advanced post-discharge health companion analyzing vitals, pain, and healing curves against instructions with clinical Gemini AI to evaluate trajectory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
